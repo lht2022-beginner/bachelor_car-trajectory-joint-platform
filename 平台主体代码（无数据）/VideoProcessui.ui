@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>VideoProcessWindow</class>
+ <widget class="QMainWindow" name="VideoProcessWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1286</width>
+    <height>779</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="minimumSize">
+    <size>
+     <width>1286</width>
+     <height>728</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>1286</width>
+     <height>728</height>
+    </size>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">#centralwidget {
+    background-image: url(&quot;./vp.png&quot;);  /* 使用资源文件路径 */
+    background-repeat: no-repeat;
+    background-position: center;
+}</string>
+   </property>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>200</x>
+      <y>390</y>
+      <width>401</width>
+      <height>251</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(0, 0, 0);</string>
+    </property>
+    <property name="text">
+     <string>TextLabel</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_1">
+    <property name="geometry">
+     <rect>
+      <x>200</x>
+      <y>120</y>
+      <width>401</width>
+      <height>241</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(0, 0, 0);</string>
+    </property>
+    <property name="text">
+     <string>TextLabel</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_3">
+    <property name="geometry">
+     <rect>
+      <x>860</x>
+      <y>120</y>
+      <width>391</width>
+      <height>241</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(0, 0, 0);</string>
+    </property>
+    <property name="text">
+     <string>视频1时空轨迹</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_4">
+    <property name="geometry">
+     <rect>
+      <x>860</x>
+      <y>390</y>
+      <width>391</width>
+      <height>251</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>12</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(0, 0, 0);</string>
+    </property>
+    <property name="text">
+     <string>视频2时空轨迹提取</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_back">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>80</y>
+      <width>121</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>AcadEref</family>
+      <pointsize>14</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: rgb(95, 95, 95);  /* 默认背景色 */
+    color:rgb(255, 255, 255);             /* 默认文字颜色 */
+}
+
+QPushButton:pressed {
+    background-color: lightgray;  /* 按下时的背景色 */
+    color: red;                   /* 按下时的文字颜色 */
+}</string>
+    </property>
+    <property name="text">
+     <string>重新选择</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>180</y>
+      <width>151</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>AcadEref</family>
+      <pointsize>14</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: rgb(95, 95, 95);  /* 默认背景色 */
+    color:rgb(255, 255, 255);             /* 默认文字颜色 */
+}
+
+QPushButton:pressed {
+    background-color: lightgray;  /* 按下时的背景色 */
+    color: red;                   /* 按下时的文字颜色 */
+}</string>
+    </property>
+    <property name="text">
+     <string>开始提取</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_2">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>220</y>
+      <width>151</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>AcadEref</family>
+      <pointsize>14</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: rgb(95, 95, 95);  /* 默认背景色 */
+    color:rgb(255, 255, 255);             /* 默认文字颜色 */
+}
+
+QPushButton:pressed {
+    background-color: lightgray;  /* 按下时的背景色 */
+    color: red;                   /* 按下时的文字颜色 */
+}</string>
+    </property>
+    <property name="text">
+     <string>暂停提取</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_4">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>260</y>
+      <width>151</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>AcadEref</family>
+      <pointsize>14</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: rgb(95, 95, 95);  /* 默认背景色 */
+    color:rgb(255, 255, 255);             /* 默认文字颜色 */
+}
+
+QPushButton:pressed {
+    background-color: lightgray;  /* 按下时的背景色 */
+    color: red;                   /* 按下时的文字颜色 */
+}</string>
+    </property>
+    <property name="text">
+     <string>终止进程</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_5">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>420</y>
+      <width>151</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>AcadEref</family>
+      <pointsize>14</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: rgb(95, 95, 95);  /* 默认背景色 */
+    color:rgb(255, 255, 255);             /* 默认文字颜色 */
+}
+
+QPushButton:pressed {
+    background-color: lightgray;  /* 按下时的背景色 */
+    color: red;                   /* 按下时的文字颜色 */
+}</string>
+    </property>
+    <property name="text">
+     <string>结果导出</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_6">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>340</y>
+      <width>151</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>AcadEref</family>
+      <pointsize>14</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: rgb(95, 95, 95);  /* 默认背景色 */
+    color:rgb(255, 255, 255);             /* 默认文字颜色 */
+}
+
+QPushButton:pressed {
+    background-color: lightgray;  /* 按下时的背景色 */
+    color: red;                   /* 按下时的文字颜色 */
+}</string>
+    </property>
+    <property name="text">
+     <string>选择视频</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_7">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>460</y>
+      <width>151</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>AcadEref</family>
+      <pointsize>14</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: rgb(95, 95, 95);  /* 默认背景色 */
+    color:rgb(255, 255, 255);             /* 默认文字颜色 */
+}
+
+QPushButton:pressed {
+    background-color: lightgray;  /* 按下时的背景色 */
+    color: red;                   /* 按下时的文字颜色 */
+}</string>
+    </property>
+    <property name="text">
+     <string>结果查看</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_8">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>540</y>
+      <width>151</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>AcadEref</family>
+      <pointsize>14</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: rgb(95, 95, 95);  /* 默认背景色 */
+    color:rgb(255, 255, 255);             /* 默认文字颜色 */
+}
+
+QPushButton:pressed {
+    background-color: lightgray;  /* 按下时的背景色 */
+    color: red;                   /* 按下时的文字颜色 */
+}</string>
+    </property>
+    <property name="text">
+     <string>识别范围</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_9">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>580</y>
+      <width>151</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>AcadEref</family>
+      <pointsize>14</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: rgb(95, 95, 95);  /* 默认背景色 */
+    color:rgb(255, 255, 255);             /* 默认文字颜色 */
+}
+
+QPushButton:pressed {
+    background-color: lightgray;  /* 按下时的背景色 */
+    color: red;                   /* 按下时的文字颜色 */
+}</string>
+    </property>
+    <property name="text">
+     <string>检测时间</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_10">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>620</y>
+      <width>151</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>AcadEref</family>
+      <pointsize>14</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: rgb(95, 95, 95);  /* 默认背景色 */
+    color:rgb(255, 255, 255);             /* 默认文字颜色 */
+}
+
+QPushButton:pressed {
+    background-color: lightgray;  /* 按下时的背景色 */
+    color: red;                   /* 按下时的文字颜色 */
+}</string>
+    </property>
+    <property name="text">
+     <string>轨迹匹配阈值</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_11">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>660</y>
+      <width>151</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>AcadEref</family>
+      <pointsize>14</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    background-color: rgb(95, 95, 95);  /* 默认背景色 */
+    color:rgb(255, 255, 255);             /* 默认文字颜色 */
+}
+
+QPushButton:pressed {
+    background-color: lightgray;  /* 按下时的背景色 */
+    color: red;                   /* 按下时的文字颜色 */
+}</string>
+    </property>
+    <property name="text">
+     <string>轨迹保留时长</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>180</x>
+      <y>650</y>
+      <width>1081</width>
+      <height>61</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLabel {
+    background-color: rgb(95, 95, 95);  /* 默认背景色 */
+    color:rgb(255, 255, 255);             /* 默认文字颜色 */
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1286</width>
+     <height>26</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
